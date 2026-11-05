@@ -1,0 +1,17 @@
+{
+  "name": "hegwer-ghl-merus-intake",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node init && node --disable-warning=ExperimentalWarning src/server.js",
+    "index": "node --disable-warning=ExperimentalWarning src/indexer.js",
+    "check-config": "node --disable-warning=ExperimentalWarning src/checkConfig.js",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 test/*.test.js",
+    "bench": "node --disable-warning=ExperimentalWarning bench/run.js",
+    "build": "node init && python3 build.py"
+  }
+}
